@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=170&section=header&text=Mohamed%20Wagdy&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Flutter%20%26%20iOS%20Developer&descAlignY=58&descSize=18" width="100%" alt="Mohamed Wagdy — Senior Flutter & iOS Developer" />
+<img src="banner.png" width="100%" alt="Mohamed Wagdy, Flutter &amp; iOS Developer in Saudi Arabia" />
 
 **I build production-grade business apps that run on mobile, web and desktop from a single codebase.**
 
