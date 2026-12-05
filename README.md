@@ -1,35 +1,84 @@
-[![MasterHead](https://www.webskittersacademy.in/wp-content/uploads/2022/04/Flutter-with-Dart-banner.png)](https://github.com/mohamedwagdy581)
-<h1 align="center">Hi 👋, I'm Mohamed Wagdi</h1>
-<h3 align="center">A Mobile Application developer from Egypt Working in Saudi Arabia</h3>
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/ef/09/36/ef0936558e58d6bebf73fee2ae895fe3.gif">
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mohamedwagdy581&label=Profile%20views&color=0e75b6&style=flat" alt="mohamedwagdy581" /> </p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:13B9FD&height=170&section=header&text=Mohamed%20Wagdy&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=Senior%20Flutter%20%26%20iOS%20Developer&descAlignY=58&descSize=18" width="100%" alt="Mohamed Wagdy — Senior Flutter & iOS Developer" />
 
-<p align="left"> <a href="https://twitter.com/@dev_mo_wagdy" target="blank"><img src="https://img.shields.io/twitter/follow/@dev_mo_wagdy?logo=twitter&style=for-the-badge" alt="@dev_mo_wagdy" /></a> </p>
+**I build production-grade business apps that run on mobile, web and desktop from a single codebase.**
 
-- 🔭 I’m currently working on [ERP Desktop System](https://github.com/mohamedwagdy581/desktop_system.git)
+Egyptian developer based in Saudi Arabia · 4+ years shipping Flutter apps · 4+ companies
 
-- 🌱 I’m currently learning **iOS & Swift Application Development**
+<a href="mailto:mohamedwagdy2030@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/mohamed-wagdi-811683454"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://mohamedwagdy581.github.io"><img src="https://img.shields.io/badge/Portfolio-1F4FE0?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 
-- 💬 Ask me about **Dart & Flutter**
+</div>
 
-- 📫 How to reach me **mohamedwagdy2030@outlook.com**
+---
 
-- ⚡ Fun fact **I think i'm funny**
+## 👨‍💻 About me
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@dev_mo_wagdy" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@dev_mo_wagdy" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/mohamed-wagdy-a17a06266?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/mohamed-wagdy-a17a06266?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" height="30" width="40" /></a>
-<a href="https://fb.com/https://www.facebook.com/profile.php?id=100091424615315" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://www.facebook.com/profile.php?id=100091424615315" height="30" width="40" /></a>
-<a href="https://instagram.com/https://www.instagram.com/mohamedwagdy2023/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="https://www.instagram.com/mohamedwagdy2023/" height="30" width="40" /></a>
+- I design and build **complete products**, from the database schema and security rules to the last pixel of the UI.
+- My recent work is **enterprise software**: HR, payroll, accounting, attendance and booking systems used daily by real teams.
+- I care about **architecture that lasts**: Clean Architecture, feature-first modules, BLoC, dependency injection and automated tests.
+- I ship to **Android, iOS, Web, Windows and macOS** from one Flutter codebase, and I also build native iOS apps with **Swift & UIKit**.
+- Fluent in **Arabic & English**. I build fully localized RTL/LTR apps by default.
+
+## 🏆 Featured work
+
+> Most of my recent production work is private, built for clients. The case studies below describe the systems without exposing client code or data.
+
+### 🏢 Enterprise HR, Payroll & Accounting ERP · *private, built solo*
+A full ERP for a company in Saudi Arabia, designed, built and maintained **end-to-end by me alone**.
+
+- **27 feature modules**: employees, attendance, leaves, payroll, accounting, approvals, HR forms, document expiry alerts, employee self-service portal and more
+- **7 user roles** (Admin, HR, Finance Manager, Accountant, Manager, Direct Manager, Employee) with **role-based dashboards** and multi-step **approval workflows**
+- **Biometric attendance integration**: automatic sync from Hikvision face/fingerprint devices via ISAPI
+- **Multi-tenant** Supabase backend secured with **Row Level Security**, Postgres functions and Edge Functions
+- Payroll runs, settlements, leave balances, accounting reports and **PDF export**
+- Arabic / English with **Hijri dates** on official forms · runs on Android, iOS, Web, Windows, macOS & Linux
+- **100K+ lines of Dart · 800+ automated tests**
+
+`Flutter` `BLoC` `Clean Architecture` `Supabase` `PostgreSQL` `RLS` `Edge Functions` `go_router` `l10n`
+
+### 📅 Booking & Scheduling Management System · *private, built solo*
+A booking platform with a desktop app for the office and mobile apps for the team.
+
+- Interactive **booking calendar**: add, edit, archive, restore, search and staff assignment
+- **Quotations** with 15% VAT, remaining-payment calculations and Hijri/Gregorian dates, exported as **PDF**
+- **Employee performance & commission reports**, Admin/Staff roles, Arabic/English
+- **Push notifications** via Firebase Cloud Messaging and Supabase Edge Functions
+- Shipped as a **Windows desktop installer** plus Android & iOS builds
+
+`Flutter` `BLoC` `Supabase` `FCM` `PDF` `Windows Desktop`
+
+## 📱 Open-source projects
+
+| Project | What it shows |
+|---|---|
+| [**Quran & Azkar**](https://github.com/mohamedwagdy581/quran) | Full Quran (Hafs) reader, daily Azkar, Tasbeeh counter, 99 Names of Allah, Arabic-first UI with custom navigation |
+| [**TradeBook**](https://github.com/mohamedwagdy581/tradebook) | Business directory with phone OTP login, Google Sign-In, location services, jobs, subscriptions and an admin panel |
+| [**ChatMe**](https://github.com/mohamedwagdy581/chat_me) | Real-time chat with Firebase, contacts, image messages, GetX modular architecture |
+| [**Bookly**](https://github.com/mohamedwagdy581/book_app) | Feature-first Clean Architecture, go_router, BLoC and polished UI |
+| [**Rick & Morty iOS**](https://github.com/mohamedwagdy581/RickAndMortyiOSApp) | Native iOS with Swift and UIKit, built programmatically with a generic networking layer |
+| [**Map Task**](https://github.com/mohamedwagdy581/map_task) | Google Maps, live location, route polylines and location search |
+
+## 🛠️ Tech stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,swift,supabase,postgres,firebase&theme=dark" alt="Flutter, Dart, Swift, Supabase, PostgreSQL, Firebase" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,postman,androidstudio,vscode&theme=dark" alt="Git, GitHub, Figma, Postman, Android Studio, VS Code" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dart.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" alt="dart" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://kotlinlang.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kotlinlang/kotlinlang-icon.svg" alt="kotlin" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+| Area | Tools |
+|---|---|
+| **Mobile & Desktop** | Flutter, Dart, Swift, UIKit, Material 3, responsive & adaptive layouts |
+| **State & Architecture** | BLoC/Cubit, GetX, Provider, Clean Architecture, MVVM, get_it, dartz |
+| **Backend** | Supabase (Postgres, RLS, RPC, Edge Functions, Storage), Firebase (Auth, Firestore, FCM, Storage), REST with Dio |
+| **Quality** | Unit & widget tests, static analysis, code reviews, release builds for 5+ platforms |
+| **Product** | Localization (AR/EN, RTL), PDF reporting, maps & location, push notifications, hardware integration |
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mohamedwagdy581&show_icons=true&locale=en&layout=compact" alt="mohamedwagdy581" /></p>
+<div align="center">
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mohamedwagdy581&show_icons=true&locale=en" alt="mohamedwagdy581" /></p>
+**Open to freelance projects and full-time roles.**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mohamedwagdy581&" alt="mohamedwagdy581" /></p>
+</div>
