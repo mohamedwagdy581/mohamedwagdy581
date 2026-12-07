@@ -24,7 +24,7 @@ Egyptian developer based in Saudi Arabia · 4+ years shipping Flutter apps · 4+
 
 ## 🏆 Featured work
 
-> Most of my recent production work is private, built for clients. The case studies below describe the systems without exposing client code or data.
+> Most of my recent production work is private, built for clients. The screenshots are the real apps, with names and branding blurred.
 
 ### 🏢 Enterprise HR, Payroll & Accounting ERP · *private, built solo*
 A full ERP for a company in Saudi Arabia, designed, built and maintained **end-to-end by me alone**.
@@ -39,6 +39,14 @@ A full ERP for a company in Saudi Arabia, designed, built and maintained **end-t
 
 `Flutter` `BLoC` `Clean Architecture` `Supabase` `PostgreSQL` `RLS` `Edge Functions` `go_router` `l10n`
 
+<p>
+  <img src="assets/erp-payroll.jpg" width="32%" alt="Preparing a payroll run" />
+  <img src="assets/erp-tasks.jpg" width="32%" alt="Assigning a task to an employee" />
+  <img src="assets/erp-forms.jpg" width="32%" alt="Finance forms" />
+</p>
+
+▶️ **[Watch the payroll approval and task flows](https://mohamedwagdy581.github.io/#work)** · more screens by role on the portfolio
+
 ### 📅 Booking & Scheduling Management System · *private, built solo*
 A booking platform with a desktop app for the office and mobile apps for the team.
 
@@ -49,6 +57,11 @@ A booking platform with a desktop app for the office and mobile apps for the tea
 - Shipped as a **Windows desktop installer** plus Android & iOS builds
 
 `Flutter` `BLoC` `Supabase` `FCM` `PDF` `Windows Desktop`
+
+<p>
+  <img src="assets/booking-calendar.jpg" width="49%" alt="Bookings calendar" />
+  <img src="assets/booking-quote.jpg" width="49%" alt="Booking details and quotation" />
+</p>
 
 ## 📱 Open-source projects
 
