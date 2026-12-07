@@ -35,7 +35,7 @@ A full ERP for a company in Saudi Arabia, designed, built and maintained **end-t
 - **Multi-tenant** Supabase backend secured with **Row Level Security**, Postgres functions and Edge Functions
 - Payroll runs, settlements, leave balances, accounting reports and **PDF export**
 - Arabic / English with **Hijri dates** on official forms · runs on Android, iOS, Web, Windows, macOS & Linux
-- **100K+ lines of Dart · 800+ automated tests**
+- **100K+ lines of Dart**
 
 `Flutter` `BLoC` `Clean Architecture` `Supabase` `PostgreSQL` `RLS` `Edge Functions` `go_router` `l10n`
 
@@ -62,6 +62,18 @@ A booking platform with a desktop app for the office and mobile apps for the tea
   <img src="assets/booking-calendar.jpg" width="49%" alt="Bookings calendar" />
   <img src="assets/booking-quote.jpg" width="49%" alt="Booking details and quotation" />
 </p>
+
+### 🥕 Thimar: fruit & vegetable delivery platform · *my own product, open source, in final testing*
+One platform for many shops. Customers order from stores that deliver to their district; each store runs its orders, products and offers from its own dashboard, with every store's data isolated by Row Level Security.
+
+- **Customer app**: stores by district, cart, address pinned on the map, cash on delivery, live order status
+- **Store dashboard**: new-order alerts, order flow from accepted to delivered, products, offers, hours, delivery areas, staff invites
+- **Platform admin**: platform-wide numbers, suspend or reopen a store
+- Arabic / English, account deletion, ratings and reorder
+
+`Flutter` `Supabase` `PostgreSQL` `RLS` `Realtime` `Edge Functions` `OpenStreetMap`
+
+🔗 **[Source on GitHub](https://github.com/mohamedwagdy581/thimar)**
 
 ## 📱 Open-source projects
 
