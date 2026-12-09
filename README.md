@@ -63,17 +63,17 @@ A booking platform with a desktop app for the office and mobile apps for the tea
   <img src="assets/booking-quote.jpg" width="49%" alt="Booking details and quotation" />
 </p>
 
-### 🥕 Thimar: fruit & vegetable delivery platform · *my own product, open source, in final testing*
+### 🥕 Thimar: fruit & vegetable delivery platform · *my own product, in final testing*
 One platform for many shops. Customers order from stores that deliver to their district; each store runs its orders, products and offers from its own dashboard, with every store's data isolated by Row Level Security.
 
-- **Customer app**: stores by district, cart, address pinned on the map, cash on delivery, live order status
+- **Customer app**: stores by district, cart, address pinned on the map, cash on delivery, live order status, push notifications, Google sign-in
 - **Store dashboard**: new-order alerts, order flow from accepted to delivered, products, offers, hours, delivery areas, staff invites
 - **Platform admin**: platform-wide numbers, suspend or reopen a store
 - Arabic / English, account deletion, ratings and reorder
 
 `Flutter` `Supabase` `PostgreSQL` `RLS` `Realtime` `Edge Functions` `OpenStreetMap`
 
-🔗 **[Source on GitHub](https://github.com/mohamedwagdy581/thimar)**
+🔗 **[Screenshots & architecture](https://github.com/mohamedwagdy581/thimar-showcase)** · the code is private, shared on request
 
 ## 📱 Open-source projects
 
