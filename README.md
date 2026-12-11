@@ -63,17 +63,18 @@ A booking platform with a desktop app for the office and mobile apps for the tea
   <img src="assets/booking-quote.jpg" width="49%" alt="Booking details and quotation" />
 </p>
 
-### 🥕 Thimar: fruit & vegetable delivery platform · *my own product, in final testing*
+### 🥕 Thimar: fruit & vegetable delivery platform · *my own product, in closed testing on Google Play*
 One platform for many shops. Customers order from stores that deliver to their district; each store runs its orders, products and offers from its own dashboard, with every store's data isolated by Row Level Security.
 
 - **Customer app**: stores by district, cart, address pinned on the map, cash on delivery, live order status, push notifications, Google sign-in
 - **Store dashboard**: new-order alerts, order flow from accepted to delivered, products, offers, hours, delivery areas, staff invites
+- **Drivers**: orders on offer to the store's drivers, first to take one gets it; hand-over only with the customer's code and a camera photo; the store tracks the cash each driver holds
 - **Platform admin**: platform-wide numbers, suspend or reopen a store
 - Arabic / English, account deletion, ratings and reorder
 
 `Flutter` `Supabase` `PostgreSQL` `RLS` `Realtime` `Edge Functions` `OpenStreetMap`
 
-🔗 **[Screenshots & architecture](https://github.com/mohamedwagdy581/thimar-showcase)** · the code is private, shared on request
+🔗 **[Screenshots & architecture](https://github.com/mohamedwagdy581/thimar-showcase)** · case study: [English](https://github.com/mohamedwagdy581/thimar-showcase/blob/main/case-study/thimar-case-study-en.pdf) · [العربية](https://github.com/mohamedwagdy581/thimar-showcase/blob/main/case-study/thimar-case-study-ar.pdf) · the code is private, shared on request
 
 ## 📱 Open-source projects
 
